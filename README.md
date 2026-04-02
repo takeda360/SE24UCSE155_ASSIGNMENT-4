@@ -1,22 +1,40 @@
-\# Assignment 4 - Map Coloring CSP
+\# Assignment 4 - CSP Problems
 
 
 
-\## Problem 1: Australia Map Coloring
+\## Problem 1
 
-Implemented CSP with backtracking for 7 states of Australia.
+Australia Map Coloring using CSP (Backtracking)
 
 
 
-\## Problem 2: Telangana Map Coloring
+\## Problem 2
 
-Applied CSP to Telangana districts using adjacency constraints.
+Telangana Map Coloring using CSP
+
+
+
+\## Problem 3
+
+Sudoku Solver using CSP Backtracking
+
+
+
+\## Problem 4
+
+Cryptarithmetic Problem (SEND + MORE = MONEY)
 
 
 
 \## How to Run
 
-python australia\_csp.py
 
-python telangana\_csp.py
+
+python australia\_csp.py  
+
+python telangana\_csp.py  
+
+python sudoku\_csp.py  
+
+python crypto\_csp.py
 
